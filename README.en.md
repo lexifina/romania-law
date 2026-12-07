@@ -91,7 +91,7 @@ See [`LICENSE`](LICENSE). The legal texts are official texts of Romanian normati
 ## Built from it
 
 - [visualisations/](visualisations/): Romanian law in 30 charts: who makes it (Parliament's laws or the Government's emergency ordinances), the codes, the Constitutional Court, the Fiscal Code, the Official Gazette, and Romania against its neighbours, Spain and the rest of global law.
-- [Textdelege](https://textdelege.ro), by [@bogdantoma27](https://github.com/bogdantoma27) and independent of Lexifina: the Constitution and 20 codes, read from this repository every day, with every version of each article, the act behind each paragraph and the CCR and ÎCCJ decisions on it.
+- [PaxLex](https://paxlex.ro), by [@LascarPaul](https://github.com/LascarPaul) and independent of Lexifina (launching soon): Romanian law without friction for citizens: search across acts and articles, the text in force on any date, every version compared word by word, and the links between acts.
 
 ## More
 

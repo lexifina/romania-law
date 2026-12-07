@@ -93,7 +93,7 @@ Aceasta este o traducere a versiunii în engleză ([README.en.md](README.en.md))
 ## Construite pe baza lui
 
 - [visualisations/](visualisations/): dreptul românesc în 30 de grafice: cine îl face (legile Parlamentului sau ordonanțele de urgență ale Guvernului), codurile, Curtea Constituțională, Codul fiscal, Monitorul Oficial și România comparată cu vecinii săi, cu Spania și cu restul dreptului global.
-- [Textdelege](https://textdelege.ro), de [@bogdantoma27](https://github.com/bogdantoma27), independent de Lexifina: Constituția și 20 de coduri, citite zilnic din acest depozit, cu fiecare versiune a fiecărui articol, actul din spatele fiecărui alineat și deciziile CCR și ÎCCJ privitoare la articol.
+- [PaxLex](https://paxlex.ro), de [@LascarPaul](https://github.com/LascarPaul), independent de Lexifina (în curs de lansare): dreptul românesc fără fricțiune pentru cetățeni: căutare în acte și articole, textul în vigoare la orice dată, fiecare versiune comparată cuvânt cu cuvânt și legăturile dintre acte.
 
 ## Mai multe
 
