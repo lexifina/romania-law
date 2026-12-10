@@ -1,18 +1,11 @@
 # Norme metodologice din 26 februarie 2016 de aplicare a Legii nr. 350/2001 privind amenajarea teritoriului și urbanismul și de elaborare și actualizare a documentațiilor de urbanism (anexa la Ordinul DEZVOLTARE nr. 233/2016)
 
-Anexa la Ordin dezvoltare nr. 233/2016 · 1 versions, from 2016-03-17 (latest in force: 2016-03-17) · <https://legislatie.just.ro/Public/DetaliiDocument/176683>
+Anexa la Ordin dezvoltare nr. 233/2016 · 2 versions, from 2016-03-17 (latest in force: 2026-08-25) · <https://legislatie.just.ro/Public/DetaliiDocument/176683>
 
-**Status:** Published as it appeared in the Monitorul Oficial, as a document of its own approved by Ordin dezvoltare nr. 233/2016; later amendments, if any, are not yet applied.
+**Status:** Repealed with Ordin dezvoltare nr. 233/2016, except its annexes nr. 4, 5 and 6 (not held here): the norms and their annexes nr. 1, 2 and 3 are removed by Legea nr. 169/2026 (Codul amenajării teritoriului, urbanismului și construcțiilor), art. 576 alin. (3) lit. d), from 25 August 2026. Before that: Published as it appeared in the Monitorul Oficial, as a document of its own approved by Ordin dezvoltare nr. 233/2016; later amendments, if any, are not yet applied.
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
-| Text | [text.md](text.md) | 0 |  |
-| Anexa nr. 1 (what it is) | [anexa-1/README.md](anexa-1/README.md) | 0 |  |
-| Anexa nr. 1 | [anexa-1/text.md](anexa-1/text.md) | 0 |  |
-| Anexa nr. 2 (what it is) | [anexa-2/README.md](anexa-2/README.md) | 0 |  |
-| Anexa nr. 2 | [anexa-2/text.md](anexa-2/text.md) | 0 |  |
-| Anexa nr. 3 (what it is) | [anexa-3/README.md](anexa-3/README.md) | 0 |  |
-| Anexa nr. 3 | [anexa-3/text.md](anexa-3/text.md) | 0 |  |
 
 Act id: `anexa-ordin-dezvoltare-233-2016-anexa` (tags `anexa-ordin-dezvoltare-233-2016-anexa/<day>`; `python tools/on.py <day> anexa-ordin-dezvoltare-233-2016-anexa`).
 

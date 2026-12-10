@@ -1,36 +1,15 @@
 # Ordonanța Guvernului nr. 67/2004
 
-OG nr. 67/2004 · 2 versions, from 2005-01-01 (latest in force: 2005-01-01) · <https://legislatie.just.ro/Public/DetaliiDocument/102690>
+OG nr. 67/2004 · 3 versions, from 2005-01-01 (latest in force: 2026-04-16) · <https://legislatie.just.ro/Public/DetaliiDocument/102690>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
-| Art. 1 | [art-001.md](art-001.md) | 1 | 2005-01-01 |
-| Art. 2 | [art-002.md](art-002.md) | 1 | 2005-01-01 |
-| Art. 3 | [art-003.md](art-003.md) | 1 | 2005-01-01 |
-| Art. 4 | [art-004.md](art-004.md) | 1 | 2005-01-01 |
-| Art. 5 | [art-005.md](art-005.md) | 1 | 2005-01-01 |
-| Art. 6 | [art-006.md](art-006.md) | 1 | 2005-01-01 |
-| Art. 7 | [art-007.md](art-007.md) | 1 | 2005-01-01 |
-| Art. 8 | [art-008.md](art-008.md) | 1 | 2005-01-01 |
-| Art. 9 | [art-009.md](art-009.md) | 1 | 2005-01-01 |
-| Art. 10 | [art-010.md](art-010.md) | 1 | 2005-01-01 |
-| Art. 11 | [art-011.md](art-011.md) | 1 | 2005-01-01 |
-| Art. 12 | [art-012.md](art-012.md) | 1 | 2005-01-01 |
-| Art. 13 | [art-013.md](art-013.md) | 1 | 2005-01-01 |
-| Art. 14 | [art-014.md](art-014.md) | 1 | 2005-01-01 |
-| Art. 15 | [art-015.md](art-015.md) | 1 | 2005-01-01 |
-| Art. 16 | [art-016.md](art-016.md) | 1 | 2005-01-01 |
-| Art. 17 | [art-017.md](art-017.md) | 1 | 2005-01-01 |
-| Art. 18 | [art-018.md](art-018.md) | 1 | 2005-01-01 |
-| Art. 19 | [art-019.md](art-019.md) | 1 | 2005-01-01 |
-| Art. 20 | [art-020.md](art-020.md) | 1 | 2005-01-01 |
-| Art. 21 | [art-021.md](art-021.md) | 0 |  |
-| Art. 22 | [art-022.md](art-022.md) | 0 |  |
 
 Act id: `og-67-2004` (tags `og-67-2004/<day>`; `python tools/on.py <day> og-67-2004`).
 
 ## Decisions made by hand
 
+- OG nr. 67/2004: repealed in full by OUG nr. 26/2026 (art. I), from 16 April 2026, the day the repealing ordinance took effect; read from the repealing act as main holds it. The last version, of 16 April 2026, removes every article. Main had left it in force until a scan of the 2025-2026 acts for whole-act repeals on 2026-12-11, after lexifina/romania-law issue #4. The act as it stood before: `python tools/on.py 2026-04-15 og-67-2004`.
 - OG nr. 67/2004: added 2026-11-02, one of the Portalul legislativ's consolidated forms per version, as for the other acts. A capture was used only if it was complete and the page showed the form its document id stands for. The forms are those listed by DetaliiDocumentAfis/54635 as captured on 2026-02-09, the newest capture of any of the act's pages: 1 forms, 1 held.
 - OG nr. 67/2004: the newest form held is that of 01.01.2005; amendments in force after it may be missing.
 - OG nr. 67/2004: built by Lexifina with the default rules: the forms are those the portal lists, each version is dated by its form or by the notes it prints, and no rule or ruling made for this act alone was applied. Two parses are identical, the newest form read afresh equals the latest version article by article, and every article a form leaves out is settled by the standing rules.

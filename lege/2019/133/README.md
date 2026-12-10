@@ -1,25 +1,15 @@
 # Legea nr. 133/2019 pentru înființarea Agenției pentru Calitatea și Marketingul Produselor Agroalimentare
 
-Legea nr. 133/2019 · 7 versions, from 2026-01-01 (latest in force: 2026-01-02) · <https://legislatie.just.ro/Public/DetaliiDocument/292524>
+Legea nr. 133/2019 · 8 versions, from 2026-01-01 (latest in force: 2026-01-01) · <https://legislatie.just.ro/Public/DetaliiDocument/292524>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
-| Art. 1 | [art-001.md](art-001.md) | 0 |  |
-| Art. 2 | [art-002.md](art-002.md) | 0 |  |
-| Art. 3 | [art-003.md](art-003.md) | 0 |  |
-| Art. 4 | [art-004.md](art-004.md) | 0 |  |
-| Art. 5 | [art-005.md](art-005.md) | 0 |  |
-| Art. 6 | [art-006.md](art-006.md) | 0 |  |
-| Art. 7 | [art-007.md](art-007.md) | 0 |  |
-| Art. 8 | [art-008.md](art-008.md) | 0 |  |
-| Art. 9 | [art-009.md](art-009.md) | 0 |  |
-| Art. 10 | [art-010.md](art-010.md) | 0 |  |
-| Art. 11 | [art-011.md](art-011.md) | 6 | 2026-01-02 |
 
 Act id: `legea-133-2019` (tags `legea-133-2019/<day>`; `python tools/on.py <day> legea-133-2019`).
 
 ## Decisions made by hand
 
+- Legea nr. 133/2019: repealed in full by OUG nr. 92/2025 (art. IV), from 1 January 2026, the day its art. IV names ("La data de 1 ianuarie 2026"); read from the repealing act as main holds it. The last version, of 1 January 2026, removes every article. Main had left it in force until a scan of the 2025-2026 acts for whole-act repeals on 2026-12-11, after lexifina/romania-law issue #4. The act as it stood before: `python tools/on.py 2025-12-31 legea-133-2019`.
 - Legea nr. 133/2019: added 2026-11-02, one of the Portalul legislativ's consolidated forms per version, as for the other acts. A capture was used only if it was complete and the page showed the form its document id stands for. The forms are those listed by DetaliiDocumentAfis/216071 as captured on 2025-11-18, the newest capture of any of the act's pages: 6 forms, 6 held.
 - Legea nr. 133/2019: the newest form held is that of 02.01.2026; amendments in force after it may be missing.
 - Legea nr. 133/2019: added by Lexifina's automatic pass with the default rules: the forms are those the portal lists, each version is dated by its form or by the notes it prints, and no rule or ruling made for this act alone was applied. It was published only because every automatic check passed: two parses identical, the newest form read afresh equal to the latest version article by article, every article a form leaves out settled by the standing rules, every version dated by a rule or a stated in-force day, and no unexplained change other than diacritics or spacing.

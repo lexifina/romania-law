@@ -1,6 +1,6 @@
 act,status,last_verified,check_due,method,newest_change,newest_change_date,change_in_repo,official_url
 legea-1-1995,pending-change,2026-11-04,2026-11-11,amendment-search,legea-119-1995,1995-12-11,no,https://legislatie.just.ro/Public/DetaliiDocument/5611
-legea-10-1995,stale,2026-02-16,2026-02-23,consolidated-form,oug-87-2025,2025-12-24,yes,https://legislatie.just.ro/Public/DetaliiDocument/5729
+legea-10-1995,current,2026-12-11,2026-12-18,amendment-search,legea-169-2026,2026-08-25,yes,https://legislatie.just.ro/Public/DetaliiDocument/5729
 legea-100-1995,pending-change,2026-11-06,2026-11-13,amendment-search,amending acts named in the act's README.md,,no,https://legislatie.just.ro/Public/DetaliiDocument/6244
 legea-101-1995,pending-change,2026-11-04,2026-11-11,amendment-search,og-64-2001,2001-09-01,no,https://legislatie.just.ro/Public/DetaliiDocument/6249
 legea-102-1995,current,2026-11-06,2026-11-13,amendment-search,,,,https://legislatie.just.ro/Public/DetaliiDocument/6254

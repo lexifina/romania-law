@@ -4504,6 +4504,18 @@
      "units": 63,
      "source_url": "https://web.archive.org/web/20260712181948id_/https://legislatie.just.ro/Public/DetaliiDocument/55794",
      "sha256": "eebdda335cf7a4f383e8160477317b5043eaa0c806139a636775ea30c99ec72d"
+    },
+    {
+     "from": "2026-08-19",
+     "units": 63,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/312386",
+     "sha256": "bc2b41ed5b5f6c9832a643349fbe6ef0f39cf9ac6c060903ce6fa1ca09b9f039"
+    },
+    {
+     "from": "2026-08-25",
+     "units": 0,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313329",
+     "sha256": "586b85f1cafa89938047f357f0e8ea10967074159360982f0d5dec1da0e15757"
     }
    ]
   },
@@ -10681,6 +10693,12 @@
      "units": 47,
      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/305512",
      "sha256": "082909d6f4e793796453274a13b354af085148ccc43d4d2e58de2fafd7876fc6"
+    },
+    {
+     "from": "2026-08-25",
+     "units": 2,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313329",
+     "sha256": "586b85f1cafa89938047f357f0e8ea10967074159360982f0d5dec1da0e15757"
     }
    ]
   },
@@ -11311,6 +11329,276 @@
      "units": 10,
      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/214062",
      "sha256": "4052fe83f21149ee89113c83dd1651dfc537cb1d05e9b52145032f7375689722"
+    }
+   ]
+  },
+  {
+   "slug": "legea-1-2026",
+   "path": "lege/2026/1",
+   "short": "Legea nr. 1/2026",
+   "title": "Legea nr. 1/2026 privind transmiterea unor terenuri din proprietatea publică a statului şi din administrarea Academiei de Ştiinţe Agricole şi Silvice \"Gheorghe Ionescu-Şişeşti\" - Institutul Naţional de Cercetare-Dezvoltare pentru Cartof şi Sfeclă de Zahăr Braşov şi Institutul de Cercetare-Dezvoltare pentru Pajişti Braşov în proprietatea publică a municipiului Braşov, judeţul Braşov",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/306259",
+   "versions": [
+    {
+     "from": "2026-01-08",
+     "units": 5,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/306259",
+     "sha256": "b46763841a92aa71d27a40bb1e4922664b3f3b46ece7e7882fef3c6fe26959f0"
+    }
+   ]
+  },
+  {
+   "slug": "legea-6-2026",
+   "path": "lege/2026/6",
+   "short": "Legea nr. 6/2026",
+   "title": "Legea nr. 6/2026 pentru modificarea art. 191 alin. (1) din Legea învăţământului preuniversitar nr. 198/2023",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/306330",
+   "versions": [
+    {
+     "from": "2026-01-12",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/306330",
+     "sha256": "58c03a8fa1f16aab806f0680550eb35f100e01d81aa13c59b64852924607234b"
+    }
+   ]
+  },
+  {
+   "slug": "legea-7-2026",
+   "path": "lege/2026/7",
+   "short": "Legea nr. 7/2026",
+   "title": "Legea nr. 7/2026 privind aprobarea Ordonanţei de urgenţă a Guvernului nr. 60/2024 pentru modificarea şi completarea unor acte normative în domeniul culturii",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/306332",
+   "versions": [
+    {
+     "from": "2026-01-12",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/306332",
+     "sha256": "2a778e305b8cf3513cf771f04125d1e300f1bec0f31f7caa65e27d1aed17e29e"
+    }
+   ]
+  },
+  {
+   "slug": "legea-8-2026",
+   "path": "lege/2026/8",
+   "short": "Legea nr. 8/2026",
+   "title": "Legea nr. 8/2026 privind aprobarea Ordonanţei de urgenţă a Guvernului nr. 34/2025 pentru modificarea art. 8 din Ordonanţa de urgenţă a Guvernului nr. 67/2023 privind instituirea unei măsuri cu caracter temporar de combatere a creşterii excesive a preţurilor la unele produse agricole şi alimentare, precum şi a art. 13 din Ordonanţa de urgenţă a Guvernului nr. 84/2023 privind instituirea unui mecanism de consultare şi reacţie coordonată în contextul implementării sistemului de autorizare la export introdus de Ucraina pentru produsele agricole",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/306334",
+   "versions": [
+    {
+     "from": "2026-01-12",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/306334",
+     "sha256": "845e61685925c016870d00ac6ae6aa4ec5bb9934711438bbaeb713fcf48bcba4"
+    }
+   ]
+  },
+  {
+   "slug": "legea-17-2026",
+   "path": "lege/2026/17",
+   "short": "Legea nr. 17/2026",
+   "title": "Legea nr. 17/2026 pentru modificarea şi completarea Legii învăţământului superior nr. 199/2023",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/306447",
+   "versions": [
+    {
+     "from": "2026-01-19",
+     "units": 2,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/306447",
+     "sha256": "eaa91a87480dca0849bedacab15496a465bf150200b4e257062f681c9ca95b6a"
+    }
+   ]
+  },
+  {
+   "slug": "legea-24-2026",
+   "path": "lege/2026/24",
+   "short": "Legea nr. 24/2026",
+   "title": "Legea nr. 24/2026 pentru modificarea şi completarea unor acte normative din domeniul pensiilor de serviciu",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307599",
+   "versions": [
+    {
+     "from": "2026-03-01",
+     "units": 6,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/307599",
+     "sha256": "44a50ad3dfe825b8096266fd5a346b7743de70be9fc40dd9af3912e6b947d742"
+    }
+   ]
+  },
+  {
+   "slug": "legea-43-2026",
+   "path": "lege/2026/43",
+   "short": "Legea nr. 43/2026",
+   "title": "Legea nr. 43/2026 bugetului de stat pe anul 2026",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/308865",
+   "versions": [
+    {
+     "from": "2026-03-30",
+     "units": 82,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/308865",
+     "sha256": "da42c54f99b5c7df0134c792b0b701c4e97c1ed5cb1eb36a651c056300051160"
+    }
+   ]
+  },
+  {
+   "slug": "legea-44-2026",
+   "path": "lege/2026/44",
+   "short": "Legea nr. 44/2026",
+   "title": "Legea nr. 44/2026 bugetului asigurărilor sociale de stat pe anul 2026",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/308863",
+   "versions": [
+    {
+     "from": "2026-03-30",
+     "units": 27,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/308863",
+     "sha256": "512b5d73f0c817b1354e3b73596b4a3bb35cd455cc5051e88286cc8267b45a42"
+    }
+   ]
+  },
+  {
+   "slug": "legea-47-2026",
+   "path": "lege/2026/47",
+   "short": "Legea nr. 47/2026",
+   "title": "Legea nr. 47/2026 pentru instituirea zilei de 10 septembrie ca Ziua Ţării Moţilor",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/309447",
+   "versions": [
+    {
+     "from": "2026-04-10",
+     "units": 4,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/309447",
+     "sha256": "f0c88c3fca984a9355152c7f8096532ca8af156b6b1e678b3cecada1b7d5ee6f"
+    }
+   ]
+  },
+  {
+   "slug": "legea-49-2026",
+   "path": "lege/2026/49",
+   "short": "Legea nr. 49/2026",
+   "title": "Legea nr. 49/2026 pentru completarea art. 129 din Legea nr. 272/2004 privind protecţia şi promovarea drepturilor copilului",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/309451",
+   "versions": [
+    {
+     "from": "2026-04-10",
+     "units": 2,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/309451",
+     "sha256": "62041e4e89249cb809177fc5e8d6a0f5d1cb6e14bc92ac686eb8bdb745fec2b4"
+    }
+   ]
+  },
+  {
+   "slug": "legea-50-2026",
+   "path": "lege/2026/50",
+   "short": "Legea nr. 50/2026",
+   "title": "Legea nr. 50/2026 privind aprobarea Ordonanţei de urgenţă a Guvernului nr. 38/2024 pentru modificarea şi completarea Legii nr. 111/2022 privind reglementarea activităţii prestatorului casnic",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/309641",
+   "versions": [
+    {
+     "from": "2026-04-20",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/309641",
+     "sha256": "d3e0f5a985d67206d382bf797233f820bdd97758e826e6e054450d26f2120a49"
+    }
+   ]
+  },
+  {
+   "slug": "legea-60-2026",
+   "path": "lege/2026/60",
+   "short": "Legea nr. 60/2026",
+   "title": "Legea nr. 60/2026 privind ratificarea Convenţiei multilaterale pentru a facilita implementarea pilonului doi al regulii de supunere la impozitare, adoptată la Paris la 15 septembrie 2023, deschisă spre semnare la 2 octombrie 2023 şi semnată de România la Paris la 19 septembrie 2024",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/310188",
+   "versions": [
+    {
+     "from": "2026-05-03",
+     "units": 2,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/310188",
+     "sha256": "93b4490c70d1af7f799a0ca50be989a52593881d71b0b41596830b051dbb833e"
+    }
+   ]
+  },
+  {
+   "slug": "legea-61-2026",
+   "path": "lege/2026/61",
+   "short": "Legea nr. 61/2026",
+   "title": "Legea nr. 61/2026 pentru modificarea şi completarea Legii nr. 95/2006 privind reforma în domeniul sănătăţii",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/310170",
+   "versions": [
+    {
+     "from": "2026-05-03",
+     "units": 2,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/310170",
+     "sha256": "95a355e6c16116538a69b2dcef2237ff45eb7577cf91d992ef6aab4fb7955777"
+    }
+   ]
+  },
+  {
+   "slug": "legea-75-2026",
+   "path": "lege/2026/75",
+   "short": "Legea nr. 75/2026",
+   "title": "Legea nr. 75/2026 pentru modificarea art. 597 din Legea nr. 135/2010 privind Codul de procedură penală",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/310927",
+   "versions": [
+    {
+     "from": "2026-05-24",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/310927",
+     "sha256": "4257754c1d8b0dac49b71db2ad4e1d7257c2f545a9591a02b3021175e058097d"
+    }
+   ]
+  },
+  {
+   "slug": "legea-79-2026",
+   "path": "lege/2026/79",
+   "short": "Legea nr. 79/2026",
+   "title": "Legea nr. 79/2026 privind aprobarea Ordonanţei de urgenţă a Guvernului nr. 104/2024 pentru modificarea şi completarea Ordonanţei de urgenţă a Guvernului nr. 196/2005 privind Fondul pentru mediu, precum şi pentru modificarea art. 22 din Ordonanţa de urgenţă a Guvernului nr. 60/2022 privind stabilirea cadrului instituţional şi financiar de implementare şi gestionare a fondurilor alocate României prin Fondul pentru modernizare, precum şi pentru modificarea şi completarea unor acte normative",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/311011",
+   "versions": [
+    {
+     "from": "2026-05-29",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/311011",
+     "sha256": "c9a976e7773859548b0f9bebca030164bda0a424f6c3c900005a0b12f18b6062"
+    }
+   ]
+  },
+  {
+   "slug": "legea-89-2026",
+   "path": "lege/2026/89",
+   "short": "Legea nr. 89/2026",
+   "title": "Legea nr. 89/2026 pentru aprobarea Ordonanţei de urgenţă a Guvernului nr. 4/2026 privind stabilirea cadrului instituţional, precum şi a măsurilor necesare pentru punerea în aplicare a prevederilor Regulamentului (UE) 2023/1.804 al Parlamentului European şi al Consiliului din 13 septembrie 2023 privind instalarea infrastructurii pentru combustibili alternativi şi de abrogare a Directivei 2014/94/UE",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/311250",
+   "versions": [
+    {
+     "from": "2026-06-12",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/311250",
+     "sha256": "034ffba27e0a4b2a2353f7f745625d58a3484d7207777dca0a5d0a62bc99f937"
+    }
+   ]
+  },
+  {
+   "slug": "legea-95-2026",
+   "path": "lege/2026/95",
+   "short": "Legea nr. 95/2026",
+   "title": "Legea nr. 95/2026 privind aprobarea Ordonanţei de urgenţă a Guvernului nr. 21/2026 pentru modificarea şi completarea Ordonanţei de urgenţă a Guvernului nr. 62/2025 privind măsurile de punere în aplicare a Regulamentului (UE) 2025/1.106 al Consiliului din 27 mai 2025 de instituire a Instrumentului \"Acţiunea pentru securitatea Europei\" (SAFE) prin consolidarea industriei europene de apărare, precum şi pentru modificarea şi completarea unor acte normative",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/311337",
+   "versions": [
+    {
+     "from": "2026-06-15",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/311337",
+     "sha256": "5c18907d900fc0231f76960d8f228f6bb56a8ed2835ac542d14ec64e69fcef97"
+    }
+   ]
+  },
+  {
+   "slug": "legea-100-2026",
+   "path": "lege/2026/100",
+   "short": "Legea nr. 100/2026",
+   "title": "Legea nr. 100/2026 pentru reglementarea obligaţiilor privind desfăşurarea operaţiunilor de încărcare şi descărcare a mărfurilor, suporturilor sau ambalajelor",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/311561",
+   "versions": [
+    {
+     "from": "2026-07-24",
+     "units": 7,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/311561",
+     "sha256": "6120a6a8c418a5897480b7bc3e1ae5e30ed1681c6365a5bdb597c50d5074b5e0"
     }
    ]
   },
@@ -12658,6 +12946,21 @@
      "units": 0,
      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/21690",
      "sha256": "c4ef5b8be1aa5748ee72906e99704a9e3b87f97992aad17af1d10e57e01fe709"
+    }
+   ]
+  },
+  {
+   "slug": "legea-106-2026",
+   "path": "lege/2026/106",
+   "short": "Legea nr. 106/2026",
+   "title": "Legea nr. 106/2026 pentru ratificarea Acordului de parteneriat dintre Uniunea Europeană şi statele membre ale acesteia, pe de o parte, şi membrii Organizaţiei statelor din Africa, zona Caraibilor şi Pacific, pe de altă parte, semnat la Apia, Samoa, la 15 noiembrie 2023",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/311848",
+   "versions": [
+    {
+     "from": "2026-06-28",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/311848",
+     "sha256": "526ceddbecd50f1ef0271a136c1d67f8e3027dfe93188d23f9c95326ae42a459"
     }
    ]
   },
@@ -14047,6 +14350,12 @@
      "units": 11,
      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/292524",
      "sha256": "cd38d1e439d8bb9a94cec5adb2b5458eaab7bc46dddde3ce4dc3f26b8d0e7ec9"
+    },
+    {
+     "from": "2026-01-01",
+     "units": 0,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/306241",
+     "sha256": ""
     }
    ]
   },
@@ -15997,6 +16306,36 @@
      "units": 25,
      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/52134",
      "sha256": "889cd02b9e4d88d742212f18b8c1b831f76ff25b930d3bfce38bbff35edb48f3"
+    }
+   ]
+  },
+  {
+   "slug": "legea-144-2026",
+   "path": "lege/2026/144",
+   "short": "Legea nr. 144/2026",
+   "title": "Legea nr. 144/2026 privind unele măsuri pentru digitalizarea şi eficientizarea activităţii şi stimularea investiţiilor publice şi private în domeniul cercetare-dezvoltare şi inovare",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/312371",
+   "versions": [
+    {
+     "from": "2026-07-23",
+     "units": 6,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/312371",
+     "sha256": "3c0e9a1b0c633f846de6f0eb937fab7e82c230c5541da235a0186686dea260e0"
+    }
+   ]
+  },
+  {
+   "slug": "legea-147-2026",
+   "path": "lege/2026/147",
+   "short": "Legea nr. 147/2026",
+   "title": "Legea nr. 147/2026 pentru aprobarea Contractului de finanţare - Autostrada A1 Cofinanţare aferentă fondurilor de coeziune ale UE B - dintre România şi Banca Europeană de Investiţii, semnat la Bucureşti la 15 ianuarie 2026 şi la Luxemburg la 19 ianuarie 2026",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/312421",
+   "versions": [
+    {
+     "from": "2026-07-24",
+     "units": 6,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/312421",
+     "sha256": "0addda9957747c53556e4f86b5776e265c00b86665537ce3ec3821dcdc452880"
     }
    ]
   },
@@ -19436,6 +19775,156 @@
    ]
   },
   {
+   "slug": "legea-160-2026",
+   "path": "lege/2026/160",
+   "short": "Legea nr. 160/2026",
+   "title": "Legea nr. 160/2026 pentru modificarea şi completarea Legii energiei electrice şi a gazelor naturale nr. 123/2012",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/312476",
+   "versions": [
+    {
+     "from": "2026-07-26",
+     "units": 3,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/312476",
+     "sha256": "a0110dc4953f6ff7c2118e56593fed69ead86f6f504eab5145c2b38974c63a31"
+    }
+   ]
+  },
+  {
+   "slug": "legea-162-2026",
+   "path": "lege/2026/162",
+   "short": "Legea nr. 162/2026",
+   "title": "Legea nr. 162/2026 privind declararea situaţiei de criză pe piaţa ţiţeiului şi/sau a produselor petroliere, reducerea temporară a nivelului accizei la motorină, instituirea contribuţiei de solidaritate, precum şi pentru stabilirea unor măsuri de protecţie a economiei, populaţiei şi de funcţionare a pieţei energiei",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/313204",
+   "versions": [
+    {
+     "from": "2026-08-07",
+     "units": 21,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313204",
+     "sha256": "72844c410b63aaf5af7f87451ef11baedc58aadd4ca33852ea69d16c6e38676f"
+    }
+   ]
+  },
+  {
+   "slug": "legea-163-2026",
+   "path": "lege/2026/163",
+   "short": "Legea nr. 163/2026",
+   "title": "Legea nr. 163/2026 privind aprobarea Ordonanţei de urgenţă a Guvernului nr. 39/2026 pentru modificarea şi completarea Ordonanţei de urgenţă a Guvernului nr. 58/2023 privind unele măsuri pentru acordarea unei prime de carieră didactică pentru personalul didactic şi didactic auxiliar, precum şi unei prime de carieră profesională pentru personalul administrativ din învăţământul de stat, suportate din fonduri externe nerambursabile, precum şi pentru instituirea unor reglementări în vederea gestionării Programului Educaţie şi Ocupare 2021-2027",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/313237",
+   "versions": [
+    {
+     "from": "2026-08-08",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313237",
+     "sha256": "7983d44140f71739ad76f4f696ce974e7aa6ecbee17cbc38ff98d15438c70f6d"
+    }
+   ]
+  },
+  {
+   "slug": "legea-164-2026",
+   "path": "lege/2026/164",
+   "short": "Legea nr. 164/2026",
+   "title": "Legea nr. 164/2026 privind instituirea unui mecanism de recompensare a performanţei pentru personalul autorităţilor administraţiei fiscale şi vamale care funcţionează în subordinea Ministerului Finanţelor cu atribuţii în colectarea veniturilor bugetului general consolidat, precum şi pentru modificarea unor acte normative",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/313239",
+   "versions": [
+    {
+     "from": "2026-12-01",
+     "units": 8,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313239",
+     "sha256": "fb96546d5eee893f38d3e0435a65098eedbbd089e9b35d1f8a3e695f237725bf"
+    }
+   ]
+  },
+  {
+   "slug": "legea-165-2026",
+   "path": "lege/2026/165",
+   "short": "Legea nr. 165/2026",
+   "title": "Legea nr. 165/2026 pentru modificarea şi completarea Ordonanţei de urgenţă a Guvernului nr. 57/2019 privind Codul administrativ",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/313268",
+   "versions": [
+    {
+     "from": "2026-08-09",
+     "units": 11,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313268",
+     "sha256": "28a1a6138073f95e0189bd6ecceab91b53f3e4d978e47e22ea01091fce3a982f"
+    }
+   ]
+  },
+  {
+   "slug": "legea-168-2026",
+   "path": "lege/2026/168",
+   "short": "Legea nr. 168/2026",
+   "title": "Legea nr. 168/2026 privind decarbonizarea sectorului de încălzire şi răcire, precum şi pentru modificarea şi completarea unor acte normative",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/313243",
+   "versions": [
+    {
+     "from": "2026-08-08",
+     "units": 11,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313243",
+     "sha256": "4855cc746706448f000cc4debd31caba8be6f32541d3f43bfe838e13dc0b789f"
+    }
+   ]
+  },
+  {
+   "slug": "legea-178-2026",
+   "path": "lege/2026/178",
+   "short": "Legea nr. 178/2026",
+   "title": "Legea nr. 178/2026 pentru completarea Legii nr. 7/2023 privind susţinerea procesului de dezinstituţionalizare a persoanelor adulte cu dizabilităţi şi aplicarea unor măsuri de accelerare a acestuia şi de prevenire a instituţionalizării, precum şi pentru modificarea şi completarea unor acte normative, pentru modificarea şi completarea Legii nr. 448/2006 privind protecţia şi promovarea drepturilor persoanelor cu handicap, precum şi pentru modificarea Ordonanţei de urgenţă a Guvernului nr. 90/2025 pentru modificarea şi completarea unor acte normative",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/313860",
+   "versions": [
+    {
+     "from": "2026-08-31",
+     "units": 6,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313860",
+     "sha256": "42fbca5064b685993d751f709affbcbdeb655caeb937a08b857534e3e9c001b4"
+    }
+   ]
+  },
+  {
+   "slug": "legea-179-2026",
+   "path": "lege/2026/179",
+   "short": "Legea nr. 179/2026",
+   "title": "Legea nr. 179/2026 pentru modificarea şi completarea Ordonanţei de urgenţă a Guvernului nr. 6/2025 privind măsurile aplicabile clienţilor finali din piaţa de energie electrică în perioada 1 aprilie 2025-30 iunie 2025, respectiv măsurile aplicabile clienţilor finali din piaţa de gaze naturale în perioada 1 aprilie 2025-31 martie 2026, precum şi pentru modificarea şi completarea unor acte normative din domeniul energiei şi a Ordonanţei de urgenţă a Guvernului nr. 27/2022 privind măsurile aplicabile clienţilor finali din piaţa de energie electrică şi gaze naturale în perioada 1 aprilie 2022-31 martie 2023, precum şi pentru modificarea şi completarea unor acte normative din domeniul energiei",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/313853",
+   "versions": [
+    {
+     "from": "2026-08-31",
+     "units": 4,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313853",
+     "sha256": "aa3d42c262c9ca8d13ec682bd1415ac0276a68db36e6a3005f8cd38ce9ef1799"
+    }
+   ]
+  },
+  {
+   "slug": "legea-181-2026",
+   "path": "lege/2026/181",
+   "short": "Legea nr. 181/2026",
+   "title": "Legea nr. 181/2026 pentru modificarea şi completarea Legii nr. 237/2023 privind integrarea hidrogenului din surse regenerabile şi cu emisii reduse de carbon în sectoarele industriei şi transporturilor, precum şi a Ordonanţei de urgenţă a Guvernului nr. 163/2022 pentru completarea cadrului legal de promovare a utilizării energiei din surse regenerabile, precum şi pentru modificarea şi completarea unor acte normative",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/313855",
+   "versions": [
+    {
+     "from": "2026-08-31",
+     "units": 6,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313855",
+     "sha256": "f4595b4218120a43f7687b6be63420bc1ca607601c8d2ec35e96b58cb706a7e4"
+    }
+   ]
+  },
+  {
+   "slug": "legea-182-2026",
+   "path": "lege/2026/182",
+   "short": "Legea nr. 182/2026",
+   "title": "Legea nr. 182/2026 pentru modificarea şi completarea art. 208 din Legea învăţământului preuniversitar nr. 198/2023 , pentru prorogarea unor termene şi pentru abrogarea art. LIX din Legea nr. 141/2025 privind unele măsuri fiscal-bugetare",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/313857",
+   "versions": [
+    {
+     "from": "2026-08-31",
+     "units": 4,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313857",
+     "sha256": "ddc5518652b56b38d66c4758ea65d6659148f31def6a3af6e9fb4e2e29e1c30c"
+    }
+   ]
+  },
+  {
    "slug": "legea-190-2026",
    "path": "lege/2026/190",
    "short": "Legea nr. 190/2026",
@@ -21430,6 +21919,51 @@
      "units": 1,
      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/284835",
      "sha256": "309d30c92b364d4c74410d1fc35b5082234da6971580b0fb73e6d1ca3e2499b0"
+    }
+   ]
+  },
+  {
+   "slug": "legea-196-2026",
+   "path": "lege/2026/196",
+   "short": "Legea nr. 196/2026",
+   "title": "Legea nr. 196/2026 pentru modificarea şi completarea Legii vânătorii şi a protecţiei fondului cinegetic nr. 407/2006",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/315206",
+   "versions": [
+    {
+     "from": "2026-11-14",
+     "units": 2,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/315206",
+     "sha256": "1e8aa0502c9bafe56cef354ebb08ec049d57060071b53f2c7efa3d6214d09cf3"
+    }
+   ]
+  },
+  {
+   "slug": "legea-198-2026",
+   "path": "lege/2026/198",
+   "short": "Legea nr. 198/2026",
+   "title": "Legea nr. 198/2026 privind dezvoltarea turismului balnear românesc ca domeniu strategic prioritar al economiei naţionale",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/315210",
+   "versions": [
+    {
+     "from": "2026-11-14",
+     "units": 5,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/315210",
+     "sha256": "5d4603101f5563317821eacc28a353ab2cc653d91f6e010ad866da0131464d93"
+    }
+   ]
+  },
+  {
+   "slug": "legea-202-2026",
+   "path": "lege/2026/202",
+   "short": "Legea nr. 202/2026",
+   "title": "Legea nr. 202/2026 pentru înfiinţarea şi funcţionarea conturilor de economii şi de investiţii, precum şi pentru modificarea şi completarea Legii nr. 227/2015 privind Codul fiscal",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/315218",
+   "versions": [
+    {
+     "from": "2026-10-18",
+     "units": 20,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/315218",
+     "sha256": "019fd1eae0fb81dca8405b4f6086553a393984e41a6d944e20bdc49c93884a09"
     }
    ]
   },
@@ -25777,6 +26311,12 @@
      "units": 23,
      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/28652",
      "sha256": "90711e5326686147b0f9351ccaced2bdb05d066da60f7e6e36bbd7a7beb75a1a"
+    },
+    {
+     "from": "2025-06-18",
+     "units": 0,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/298142",
+     "sha256": ""
     }
    ]
   },
@@ -32413,6 +32953,12 @@
      "units": 88,
      "source_url": "https://web.archive.org/web/20260312031022id_/https://legislatie.just.ro/Public/DetaliiDocument/29453",
      "sha256": "55a033a721ca25da37ca6023174f5096cda4f5475981f23e4a04ea8cc854b6c9"
+    },
+    {
+     "from": "2026-08-25",
+     "units": 0,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313329",
+     "sha256": "586b85f1cafa89938047f357f0e8ea10967074159360982f0d5dec1da0e15757"
     }
    ]
   },
@@ -54511,6 +55057,12 @@
      "units": 22,
      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/102690",
      "sha256": "422945573e140944ebe68de716da9e7123af7133352959a91aaac6532676e0cc"
+    },
+    {
+     "from": "2026-04-16",
+     "units": 0,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/309612",
+     "sha256": ""
     }
    ]
   },
@@ -56209,6 +56761,12 @@
      "units": 26,
      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/219300",
      "sha256": "b53fb45ac0d12e1eb5300af930282986978b1bc53a60b69598d10f1bbb4e50b1"
+    },
+    {
+     "from": "2026-06-19",
+     "units": 0,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/308474",
+     "sha256": ""
     }
    ]
   },
@@ -68363,6 +68921,96 @@
    ]
   },
   {
+   "slug": "oug-7-2026",
+   "path": "oug/2026/7",
+   "short": "OUG nr. 7/2026",
+   "title": "Ordonanța de urgență a Guvernului nr. 7/2026 ORDONANŢĂ DE URGENŢĂ nr. 7 din 24 februarie 2026 pentru modificarea şi completarea unor acte normative, precum şi pentru adoptarea unor măsuri pentru creşterea capacităţii financiare a unităţilor administrativ-teritoriale",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307573",
+   "versions": [
+    {
+     "from": "2026-02-25",
+     "units": 60,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/307573",
+     "sha256": "2af9607e95a54b78b9657da4e446018b2596792e0dadb9c087c45c14ba967df0"
+    }
+   ]
+  },
+  {
+   "slug": "oug-8-2026",
+   "path": "oug/2026/8",
+   "short": "OUG nr. 8/2026",
+   "title": "Ordonanța de urgență a Guvernului nr. 8/2026 ORDONANŢĂ DE URGENŢĂ nr. 8 din 24 februarie 2026 privind instituirea unor măsuri de relansare economică, creşterea investiţiilor productive şi a competitivităţii, precum şi pentru modificarea şi completarea unor acte normative în domeniul fiscal-bugetar",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307580",
+   "versions": [
+    {
+     "from": "2026-02-25",
+     "units": 16,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/307580",
+     "sha256": "5c79b6e08e95f73e891917547af0624c99ae3f4209525e39e747aa4fed6d6af6"
+    }
+   ]
+  },
+  {
+   "slug": "oug-17-2026",
+   "path": "oug/2026/17",
+   "short": "OUG nr. 17/2026",
+   "title": "Ordonanța de urgență a Guvernului nr. 17/2026 ORDONANŢĂ DE URGENŢĂ nr. 17 din 12 martie 2026 privind modificarea şi completarea unor acte normative",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/308251",
+   "versions": [
+    {
+     "from": "2026-03-13",
+     "units": 20,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/308251",
+     "sha256": "e522a0472838473ba781f9d6833087a7fb9f6b2ba6b995f04b748835218414ff"
+    }
+   ]
+  },
+  {
+   "slug": "oug-18-2026",
+   "path": "oug/2026/18",
+   "short": "OUG nr. 18/2026",
+   "title": "Ordonanța de urgență a Guvernului nr. 18/2026 ORDONANŢĂ DE URGENŢĂ nr. 18 din 19 martie 2026 pentru modificarea şi completarea Legii nr. 363/2007 privind combaterea practicilor incorecte ale comercianţilor în relaţia cu consumatorii şi armonizarea reglementărilor cu legislaţia europeană privind protecţia consumatorilor, precum şi a Ordonanţei de urgenţă a Guvernului nr. 34/2014 privind drepturile consumatorilor în cadrul contractelor încheiate cu profesioniştii, precum şi pentru modificarea şi completarea unor acte normative",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/308474",
+   "versions": [
+    {
+     "from": "2026-03-26",
+     "units": 5,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/308474",
+     "sha256": "0b73da6cdd5f7c486077809dac445d7bee79e018882ca4e976ca4a41732ed10b"
+    }
+   ]
+  },
+  {
+   "slug": "oug-19-2026",
+   "path": "oug/2026/19",
+   "short": "OUG nr. 19/2026",
+   "title": "Ordonanța de urgență a Guvernului nr. 19/2026 ORDONANŢĂ DE URGENŢĂ nr. 19 din 26 martie 2026 privind declararea situaţiei de criză pe piaţa ţiţeiului şi/sau a produselor petroliere, respectiv benzină şi motorină, şi pentru instituirea unor măsuri de protejare a economiei şi populaţiei pe durata situaţiei de criză, precum şi pentru modificarea Ordonanţei de urgenţă a Guvernului nr. 12/2026 privind măsurile aplicabile clienţilor casnici din piaţa de gaze naturale în perioada 1 aprilie 2026-31 martie 2027",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/308479",
+   "versions": [
+    {
+     "from": "2026-03-26",
+     "units": 12,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/308479",
+     "sha256": "d18d4255dc297ea3c3b703aa37b715b21df33820220cfc5ee7f8189a320b251b"
+    }
+   ]
+  },
+  {
+   "slug": "oug-26-2026",
+   "path": "oug/2026/26",
+   "short": "OUG nr. 26/2026",
+   "title": "Ordonanța de urgență a Guvernului nr. 26/2026 ORDONANŢĂ DE URGENŢĂ nr. 26 din 9 aprilie 2026 privind înfiinţarea Reţelei de date privind durabilitatea agricolă, precum şi modificarea unor acte normative",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/309612",
+   "versions": [
+    {
+     "from": "2026-04-16",
+     "units": 6,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/309612",
+     "sha256": "4ee3533e9c2d3f2bc0387ca22f39bb975389db411fab572a20047a4ced3ebe92"
+    }
+   ]
+  },
+  {
    "slug": "oug-30-2026",
    "path": "oug/2026/30",
    "short": "OUG nr. 30/2026",
@@ -68812,6 +69460,21 @@
      "units": 3,
      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/229405",
      "sha256": "0ddc06112fd08f6c18f2b50dfea8d783d92a5970788675eccf879b20dba00512"
+    }
+   ]
+  },
+  {
+   "slug": "oug-32-2026",
+   "path": "oug/2026/32",
+   "short": "OUG nr. 32/2026",
+   "title": "Ordonanța de urgență a Guvernului nr. 32/2026 ORDONANŢĂ DE URGENŢĂ nr. 32 din 23 aprilie 2026 privind accesul străinilor pe piaţa muncii din România, precum şi pentru modificarea şi completarea unor acte normative",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/309832",
+   "versions": [
+    {
+     "from": "2026-04-27",
+     "units": 55,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/309832",
+     "sha256": "02577feedec2bb91442caf5136cc910ef4820b2f205c1cc6ff6f5e1006a055d7"
     }
    ]
   },
@@ -220562,6 +221225,21 @@
    ]
   },
   {
+   "slug": "legea-169-2026",
+   "path": "lege/2026/169",
+   "short": "Legea nr. 169/2026",
+   "title": "Legea nr. 169/2026 privind Codul amenajării teritoriului, urbanismului și construcțiilor",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/313329",
+   "versions": [
+    {
+     "from": "2026-08-25",
+     "units": 584,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313329",
+     "sha256": "586b85f1cafa89938047f357f0e8ea10967074159360982f0d5dec1da0e15757"
+    }
+   ]
+  },
+  {
    "slug": "legea-170-2026",
    "path": "lege/2026/170",
    "short": "Legea nr. 170/2026",
@@ -280684,6 +281362,12 @@
      "units": 13,
      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/187779",
      "sha256": "753d2d6eb9313970492336a9d37e8bced9e2bb9a155a86faa35882c798d77b35"
+    },
+    {
+     "from": "2026-03-20",
+     "units": 0,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/307484",
+     "sha256": ""
     }
    ]
   },
@@ -343274,6 +343958,186 @@
    ]
   },
   {
+   "slug": "legea-206-2026",
+   "path": "lege/2026/206",
+   "short": "Legea nr. 206/2026",
+   "title": "Legea nr. 206/2026 pentru instituirea zilei de 19 noiembrie ca Ziua Naţională a Antreprenoriatului Feminin",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/316005",
+   "versions": [
+    {
+     "from": "2026-11-06",
+     "units": 2,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/316005",
+     "sha256": "5bb74e382b39487a27cb1f8cb41ab832713f8c330afa6fb34b2e7050b689b652"
+    }
+   ]
+  },
+  {
+   "slug": "legea-207-2026",
+   "path": "lege/2026/207",
+   "short": "Legea nr. 207/2026",
+   "title": "Legea nr. 207/2026 pentru modificarea şi completarea Ordonanţei de urgenţă a Guvernului nr. 195/2002 privind circulaţia pe drumurile publice",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/316007",
+   "versions": [
+    {
+     "from": "2026-11-06",
+     "units": 2,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/316007",
+     "sha256": "03aaefee15d10ff743114681c69dc495f333a86254969b118d544d8485673e9e"
+    }
+   ]
+  },
+  {
+   "slug": "legea-208-2026",
+   "path": "lege/2026/208",
+   "short": "Legea nr. 208/2026",
+   "title": "Legea nr. 208/2026 pentru completarea Ordonanţei Guvernului nr. 26/2000 cu privire la asociaţii şi fundaţii",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/316009",
+   "versions": [
+    {
+     "from": "2026-11-06",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/316009",
+     "sha256": "4be969d4a71794c0b9b3683ab9b56e496d11a53bd0f1a7c52f4a83ddd6595b14"
+    }
+   ]
+  },
+  {
+   "slug": "legea-209-2026",
+   "path": "lege/2026/209",
+   "short": "Legea nr. 209/2026",
+   "title": "Legea nr. 209/2026 privind instituirea unei scheme de ajutor de stat pentru susţinerea activităţii crescătorilor din sectorul suin în contextul evoluţiei pestei porcine africane",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/316223",
+   "versions": [
+    {
+     "from": "2026-11-16",
+     "units": 15,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/316223",
+     "sha256": "d1701d2ce8ab48bb684631c34149027c9f0393fe326852bdf775cbf6b0b88631"
+    }
+   ]
+  },
+  {
+   "slug": "legea-210-2026",
+   "path": "lege/2026/210",
+   "short": "Legea nr. 210/2026",
+   "title": "Legea nr. 210/2026 pentru completarea Legii drepturilor pacientului nr. 46/2003",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/316189",
+   "versions": [
+    {
+     "from": "2026-11-15",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/316189",
+     "sha256": "2f7baaa02697fc23915733bce706ff8a74eee9bfe2a8f1560eb3a070e3428c47"
+    }
+   ]
+  },
+  {
+   "slug": "legea-211-2026",
+   "path": "lege/2026/211",
+   "short": "Legea nr. 211/2026",
+   "title": "Legea nr. 211/2026 privind instituirea unei scheme de ajutor de stat pentru producătorii agricoli de căpşune",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/316225",
+   "versions": [
+    {
+     "from": "2026-11-16",
+     "units": 14,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/316225",
+     "sha256": "b670943624c3189c2d3225feebe8d936b155cd3c39b826d2242eb903b023b503"
+    }
+   ]
+  },
+  {
+   "slug": "legea-212-2026",
+   "path": "lege/2026/212",
+   "short": "Legea nr. 212/2026",
+   "title": "Legea nr. 212/2026 pentru modificarea şi completarea Legii nr. 118/2002 pentru instituirea indemnizaţiei de merit",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/316191",
+   "versions": [
+    {
+     "from": "2026-11-15",
+     "units": 2,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/316191",
+     "sha256": "82f42b6a23be1509458d79348810ccf1bea206159ae597c8dacf9f3142508572"
+    }
+   ]
+  },
+  {
+   "slug": "legea-214-2026",
+   "path": "lege/2026/214",
+   "short": "Legea nr. 214/2026",
+   "title": "Legea nr. 214/2026 pentru modificarea şi completarea Legii drepturilor pacientului nr. 46/2003",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/316208",
+   "versions": [
+    {
+     "from": "2026-11-16",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/316208",
+     "sha256": "0d3734a7b140b9200b788e3e2f0bf2cb9abfd8e088cebd074e4cca62bcb0a25c"
+    }
+   ]
+  },
+  {
+   "slug": "legea-215-2026",
+   "path": "lege/2026/215",
+   "short": "Legea nr. 215/2026",
+   "title": "Legea nr. 215/2026 privind stabilirea unor măsuri pentru derularea Programului naţional de dezvoltare locală",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/316195",
+   "versions": [
+    {
+     "from": "2026-11-15",
+     "units": 2,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/316195",
+     "sha256": "27da064cc69a7129451d8d45a2719416033a2c9a6b69788d247d53caae0fa072"
+    }
+   ]
+  },
+  {
+   "slug": "legea-216-2026",
+   "path": "lege/2026/216",
+   "short": "Legea nr. 216/2026",
+   "title": "Legea nr. 216/2026 pentru prorogarea termenului prevăzut la art. 7 alin. (1^1) din Ordonanţa de urgenţă a Guvernului nr. 95/2021 pentru aprobarea Programului naţional de investiţii \"Anghel Saligny\"",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/316210",
+   "versions": [
+    {
+     "from": "2026-11-16",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/316210",
+     "sha256": "5f605a61c1b96b3af6b6ae6b1c5a0e9af8e76649b99aaf70423b84d5bcd5b8cd"
+    }
+   ]
+  },
+  {
+   "slug": "legea-217-2026",
+   "path": "lege/2026/217",
+   "short": "Legea nr. 217/2026",
+   "title": "Legea nr. 217/2026 pentru modificarea Legii asistenţei sociale nr. 292/2011",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/316212",
+   "versions": [
+    {
+     "from": "2026-11-16",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/316212",
+     "sha256": "ebbb418539688621df6e7289ad1c89a02f9905dd68719ed0da1e156568cf865a"
+    }
+   ]
+  },
+  {
+   "slug": "legea-220-2026",
+   "path": "lege/2026/220",
+   "short": "Legea nr. 220/2026",
+   "title": "Legea nr. 220/2026 pentru modificarea Ordonanţei de urgenţă a Guvernului nr. 5/2015 privind deşeurile de echipamente electrice şi electronice",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/317029",
+   "versions": [
+    {
+     "from": "2026-12-07",
+     "units": 1,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/317029",
+     "sha256": "8580b322a3a440214b19a3926540a14aa648db000514b3edeb6c83dbd5305116"
+    }
+   ]
+  },
+  {
    "slug": "legea-992-1931",
    "path": "lege/1931/992",
    "short": "Legea nr. 992/1931",
@@ -357787,6 +358651,36 @@
      "units": 4,
      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/306802",
      "sha256": "9be5025060007787c495b5c7ca335e3b5395b93f9ccee046120666d5bfb27a62"
+    }
+   ]
+  },
+  {
+   "slug": "og-6-2026",
+   "path": "og/2026/6",
+   "short": "OG nr. 6/2026",
+   "title": "Ordonanța Guvernului nr. 6/2026 pentru completarea Legii nr. 207/2015 privind Codul de procedură fiscală , precum şi unele măsuri fiscal-bugetare",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/306803",
+   "versions": [
+    {
+     "from": "2026-02-02",
+     "units": 9,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/306803",
+     "sha256": "fdd03f65fda93b28d281a8ab82a9b3342bab0160eedd647c159cf9c2dd84f1ee"
+    }
+   ]
+  },
+  {
+   "slug": "og-7-2026",
+   "path": "og/2026/7",
+   "short": "OG nr. 7/2026",
+   "title": "Ordonanța Guvernului nr. 7/2026 pentru modificarea şi completarea unor acte normative din domeniul amenajării teritoriului, urbanismului, construcţiilor şi disciplinei în construcţii",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/306804",
+   "versions": [
+    {
+     "from": "2026-02-02",
+     "units": 7,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/306804",
+     "sha256": "362e09f057df95d21d9028c4018578b61ad4d5a8bbc32022200225ed19a1ac49"
     }
    ]
   },
@@ -393995,6 +394889,21 @@
    ]
   },
   {
+   "slug": "oug-38-2026",
+   "path": "oug/2026/38",
+   "short": "OUG nr. 38/2026",
+   "title": "Ordonanța de urgență a Guvernului nr. 38/2026 ORDONANŢĂ DE URGENŢĂ nr. 38 din 4 mai 2026 pentru modificarea şi completarea unor acte normative",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/310375",
+   "versions": [
+    {
+     "from": "2026-05-08",
+     "units": 14,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/310375",
+     "sha256": "14c43602477db36dc91c7bdd20582ae021d6f44cef9c6d35c9f270fb637d04ef"
+    }
+   ]
+  },
+  {
    "slug": "oug-39-2026",
    "path": "oug/2026/39",
    "short": "OUG nr. 39/2026",
@@ -414667,6 +415576,51 @@
      "units": 13,
      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/307948",
      "sha256": "251ba12c1491e8b805d17f6e009d945dee9c51f9c3042326fcb970f4e7314028"
+    }
+   ]
+  },
+  {
+   "slug": "oug-44-2026",
+   "path": "oug/2026/44",
+   "short": "OUG nr. 44/2026",
+   "title": "Ordonanța de urgență a Guvernului nr. 44/2026 ORDONANŢĂ DE URGENŢĂ nr. 44 din 12 noiembrie 2026 pentru modificarea şi completarea unor acte normative",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/316177",
+   "versions": [
+    {
+     "from": "2026-11-12",
+     "units": 5,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/316177",
+     "sha256": "fade3e4d23fe78ccb1bf7a4e70a4395453a2566f9d1cba7371de2955ce159ac9"
+    }
+   ]
+  },
+  {
+   "slug": "oug-48-2026",
+   "path": "oug/2026/48",
+   "short": "OUG nr. 48/2026",
+   "title": "Ordonanța de urgență a Guvernului nr. 48/2026 ORDONANŢĂ DE URGENŢĂ nr. 48 din 26 noiembrie 2026 pentru completarea Ordonanţei de urgenţă a Guvernului nr. 126/2011 privind echipamentele sub presiune transportabile",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/316713",
+   "versions": [
+    {
+     "from": "2026-11-27",
+     "units": 2,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/316713",
+     "sha256": "c85c5119b7ab58d03a49307da1473055d44a0e4880be9bd587f66233aff977da"
+    }
+   ]
+  },
+  {
+   "slug": "oug-49-2026",
+   "path": "oug/2026/49",
+   "short": "OUG nr. 49/2026",
+   "title": "Ordonanța de urgență a Guvernului nr. 49/2026 ORDONANŢĂ DE URGENŢĂ nr. 49 din 10 decembrie 2026 privind modificarea şi completarea unor acte normative din domeniul sănătăţii, precum şi pentru stabilirea unor măsuri în cadrul sistemului de sănătate",
+   "url": "https://legislatie.just.ro/Public/DetaliiDocument/317145",
+   "versions": [
+    {
+     "from": "2026-12-10",
+     "units": 5,
+     "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/317145",
+     "sha256": "e1d32b84cc07edd959ed45c8b00621c85ee0fd26a11b453e048d1713d6184533"
     }
    ]
   },

@@ -1,79 +1,18 @@
 # Legea nr. 50/1991 privind autorizarea executării lucrărilor de construcții
 
-Legea nr. 50/1991 · 63 versions, from 1997-01-13 (latest in force: 2026-03-27) · <https://legislatie.just.ro/Public/DetaliiDocument/55794>
+Legea nr. 50/1991 · 65 versions, from 1997-01-13 (latest in force: 2026-08-25) · <https://legislatie.just.ro/Public/DetaliiDocument/55794>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
-| Art. 1 | [art-001.md](art-001.md) | 11 | 2020-01-11 |
-| Art. 2 | [art-002.md](art-002.md) | 13 | 2023-06-10 |
-| Art. 3 | [art-003.md](art-003.md) | 14 | 2020-01-11 |
-| Art. 4 | [art-004.md](art-004.md) | 26 | 2020-01-11 |
-| Art. 5 | [art-005.md](art-005.md) | 15 | 2026-02-02 |
-| Art. 5^1 | [art-005-1.md](art-005-1.md) | 1 | 2019-11-02 |
-| Art. 6 | [art-006.md](art-006.md) | 15 | 2020-01-11 |
-| Art. 6^1 | [art-006-1.md](art-006-1.md) | 6 | 2017-05-05 |
-| Art. 7 | [art-007.md](art-007.md) | 32 | 2026-02-02 |
-| Art. 7^1 | [art-007-1.md](art-007-1.md) | 2 | 2016-11-04 |
-| Art. 7^2 | [art-007-2.md](art-007-2.md) | 2 | 2022-07-10 |
-| Art. 7^3 | [art-007-3.md](art-007-3.md) | 2 | 2017-05-05 |
-| Art. 8 | [art-008.md](art-008.md) | 13 | 2019-11-02 |
-| Art. 9 | [art-009.md](art-009.md) | 9 | 2017-05-05 |
-| Art. 10 | [art-010.md](art-010.md) | 12 | 2019-11-02 |
-| Art. 11 | [art-011.md](art-011.md) | 24 | 2023-06-03 |
-| Art. 11^1 | [art-011-1.md](art-011-1.md) | 5 | 2023-06-10 |
-| Art. 11^2 | [art-011-2.md](art-011-2.md) | 2 | 2023-06-03 |
-| Art. 11^3 | [art-011-3.md](art-011-3.md) | 1 | 2023-05-11 |
-| Art. 12 | [art-012.md](art-012.md) | 12 | 2023-04-21 |
-| Art. 13 | [art-013.md](art-013.md) | 4 | 2014-02-01 |
-| Art. 14 | [art-014.md](art-014.md) | 4 | 2019-11-02 |
-| Art. 15 | [art-015.md](art-015.md) | 7 | 2014-02-01 |
-| Art. 15^1 | [art-015-1.md](art-015-1.md) | 1 | 2019-11-02 |
-| Art. 16 | [art-016.md](art-016.md) | 5 | 2014-05-14 |
-| Art. 17 | [art-017.md](art-017.md) | 5 | 2017-07-01 |
-| Art. 18 | [art-018.md](art-018.md) | 4 | 2014-02-01 |
-| Art. 19 | [art-019.md](art-019.md) | 4 | 2014-02-01 |
-| Art. 20 | [art-020.md](art-020.md) | 6 | 2014-02-01 |
-| Art. 21 | [art-021.md](art-021.md) | 5 | 2014-02-01 |
-| Art. 22 | [art-022.md](art-022.md) | 4 | 2009-02-14 |
-| Art. 23 | [art-023.md](art-023.md) | 9 | 2021-12-20 |
-| Art. 24 | [art-024.md](art-024.md) | 13 | 2020-08-15 |
-| Art. 24^1 | [art-024-1.md](art-024-1.md) | 1 | 2014-02-01 |
-| Art. 25 | [art-025.md](art-025.md) | 5 | 2014-02-01 |
-| Art. 26 | [art-026.md](art-026.md) | 18 | 2026-03-27 |
-| Art. 27 | [art-027.md](art-027.md) | 17 | 2026-03-27 |
-| Art. 28 | [art-028.md](art-028.md) | 6 | 2016-03-18 |
-| Art. 29 | [art-029.md](art-029.md) | 9 | 2017-05-05 |
-| Art. 30 | [art-030.md](art-030.md) | 7 | 2019-11-02 |
-| Art. 30^1 | [art-030-1.md](art-030-1.md) | 3 | 2014-06-29 |
-| Art. 31 | [art-031.md](art-031.md) | 6 | 2017-05-05 |
-| Art. 32 | [art-032.md](art-032.md) | 7 | 2014-02-01 |
-| Art. 33 | [art-033.md](art-033.md) | 6 | 2014-02-01 |
-| Art. 34 | [art-034.md](art-034.md) | 6 | 2014-02-01 |
-| Art. 35 | [art-035.md](art-035.md) | 8 | 2016-03-18 |
-| Art. 36 | [art-036.md](art-036.md) | 5 | 2014-02-01 |
-| Art. 37 | [art-037.md](art-037.md) | 16 | 2026-02-25 |
-| Art. 38 | [art-038.md](art-038.md) | 6 | 2019-11-02 |
-| Art. 39 | [art-039.md](art-039.md) | 5 | 2019-06-27 |
-| Art. 40 | [art-040.md](art-040.md) | 5 | 2014-02-01 |
-| Art. 41 | [art-041.md](art-041.md) | 5 | 2016-11-04 |
-| Art. 42 | [art-042.md](art-042.md) | 6 | 2014-02-01 |
-| Art. 43 | [art-043.md](art-043.md) | 6 | 2023-05-11 |
-| Art. 43^1 | [art-043-1.md](art-043-1.md) | 1 | 2009-02-14 |
-| Art. 43^2 | [art-043-2.md](art-043-2.md) | 1 | 2009-02-14 |
-| Art. 43^3 | [art-043-3.md](art-043-3.md) | 2 | 2022-12-12 |
-| Art. 44 | [art-044.md](art-044.md) | 4 | 2014-02-01 |
-| Art. 45 | [art-045.md](art-045.md) | 14 | 2020-01-11 |
-| Art. 46 | [art-046.md](art-046.md) | 4 | 2014-06-29 |
-| Art. 47 | [art-047.md](art-047.md) | 6 | 2017-05-05 |
-| Art. 47^1 | [art-047-1.md](art-047-1.md) | 1 | 2009-10-14 |
-| Art. 48 | [art-048.md](art-048.md) | 4 | 2014-02-01 |
 
 Act id: `legea-50-1991` (tags `legea-50-1991/<day>`; `python tools/on.py <day> legea-50-1991`).
 
 ## Decisions made by hand
 
+- Legea nr. 50/1991: repealed in full by Legea nr. 169/2026 (Codul amenajării teritoriului, urbanismului și construcțiilor), art. 576 alin. (3) lit. b), from 25 August 2026, the day the code took effect (its art. 575 alin. (1): 15 days after publication in Monitorul Oficial nr. 661 of 10 August 2026). Read from the repealing act as published (document 313329 of the official web service); the last version, of 25 August 2026, removes every article. The law as it stood before: `python tools/on.py 2026-08-24 legea-50-1991`.
+- Legea nr. 50/1991: the version of 19 August 2026 inserts art. 2 alin. (5) as Legea nr. 153/2026 art. 22 words it, copied from that law as published (document 312386 of the official web service) and applied by Lexifina's code to the form of 27.03.2026; Legea nr. 153/2026 art. 26 puts it in force 30 days after publication in Monitorul Oficial nr. 592 of 20 July 2026: 19 August 2026. The Portalul legislativ's own consolidated form of 19.08.2026 could not be read: its pages refuse this machine's connections and no archive holds a copy. Reported in lexifina/romania-law issue #4.
 - Legea nr. 50/1991: added 2026-11-02, one of the Portalul legislativ's consolidated forms per version, as for the other acts: 65 pages read from Internet Archive captures, each pinned in forms.json and in its version's source_url. A capture was used only if it was complete and the page showed the form its document id stands for.
-- Legea nr. 50/1991: the newest form held is that of 27.03.2026 (the act page's capture 20260712181948 lists no later form); amendments in force after it may be missing.
+- Legea nr. 50/1991: the newest consolidated form held is that of 27.03.2026 (the act page's capture 20260712181948 lists no later form); the two later changes, of 19 and 25 August 2026, were read from the acts that made them (below). A full-text search of the official web service on 2026-12-11 finds no other act of 2026 changing its text.
 - Legea nr. 50/1991: forms never captured under their own id, read instead from a capture of the act page 55794 made while each was the newest form (the page marks the form it shows): 02.02.2026 (306156) at 20260222155142.
 - Legea nr. 50/1991: the republication of 13.01.1997 (1516) has no captured page of its own that shows it, so it is read from DetaliiDocumentAfis/1516, the republished text as printed in the Monitorul Oficial (capture 20260610215107); that page carries no amendment notes.
 - Legea nr. 50/1991: the republication of 13.10.2004 (55794) has no captured page of its own that shows it, so it is read from DetaliiDocumentAfis/55794, the republished text as printed in the Monitorul Oficial (capture 20260302150959); that page carries no amendment notes.

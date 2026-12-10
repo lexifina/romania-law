@@ -1,14 +1,11 @@
 # Ordinul nr. 839/2009 pentru aprobarea Normelor metodologice de aplicare a Legii nr. 50/1991 privind autorizarea executării lucrărilor de construcții
 
-Ordin dezvoltare nr. 839/2009 · 1 versions, from 2009-11-23 (latest in force: 2009-11-23) · <https://legislatie.just.ro/Public/DetaliiDocument/113600>
+Ordin dezvoltare nr. 839/2009 · 2 versions, from 2009-11-23 (latest in force: 2026-08-25) · <https://legislatie.just.ro/Public/DetaliiDocument/113600>
 
-**Status:** Published as it appeared in the Monitorul Oficial; later amendments, if any, are not yet applied. Not included yet: Anexa nr. 1 (NORMA 12/10/2009): its text is a document of its own that could not be matched to one record held; an annex it points to is not in the records held (Norma of 2009-10-12); a part of it is published in a "bis" issue of the Monitorul Oficial or in facsimile, which the official text leaves out.
+**Status:** Repealed in full by Legea nr. 169/2026 (Codul amenajării teritoriului, urbanismului și construcțiilor), art. 576 alin. (3) lit. e), from 25 August 2026. Before that: Published as it appeared in the Monitorul Oficial; later amendments, if any, are not yet applied. Not included yet: Anexa nr. 1 (NORMA 12/10/2009): its text is a document of its own that could not be matched to one record held; an annex it points to is not in the records held (Norma of 2009-10-12); a part of it is published in a "bis" issue of the Monitorul Oficial or in facsimile, which the official text leaves out.
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
-| Art. 1 | [art-001.md](art-001.md) | 0 |  |
-| Art. 2 | [art-002.md](art-002.md) | 0 |  |
-| Art. 3 | [art-003.md](art-003.md) | 0 |  |
 
 Act id: `ordin-dezvoltare-839-2009` (tags `ordin-dezvoltare-839-2009/<day>`; `python tools/on.py <day> ordin-dezvoltare-839-2009`).
 
