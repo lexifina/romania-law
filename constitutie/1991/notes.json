@@ -1,0 +1,112 @@
+{
+  "status": [],
+  "notes": [
+    {
+      "provision": "Constituția (republicare)",
+      "note": "Constituția României așa cum a fost modificată și completată prin Legea de revizuire a Constituției României nr. 429/2003, republicată de Consiliul Legislativ, cu reactualizarea denumirilor și dându-se textelor o nouă numerotare",
+      "source": "https://www.cdep.ro/ords/pls/dic/site.page?id=339"
+    },
+    {
+      "provision": "Legea de revizuire nr. 429/2003",
+      "note": "Legea de revizuire a Constituției României a fost aprobată prin referendumul național din 18-19 octombrie 2003 și a intrat în vigoare la data de 29 octombrie 2003, data publicării în Monitorul Oficial al României a Hotărârii Curții Constituționale nr. 3 din 22 octombrie 2003 pentru confirmarea rezultatului referendumului național din 18-19 octombrie 2003 privind Legea de revizuire a Constituției României.",
+      "source": "https://www.cdep.ro/ords/pls/dic/site.page?id=339"
+    }
+  ],
+  "ratified_treaties": {
+    "provision": "Articolul 20",
+    "publisher": "Office of the United Nations High Commissioner for Human Rights",
+    "source": "https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Treaty.aspx?CountryID=143&Lang=EN",
+    "retrieved": "2026-12-10",
+    "sha256": "d798e225eb2165e5e21d773ad33b00a635944fcaa8ab638f4ab1dcecd50abea3",
+    "treaties": [
+      {
+        "treaty": "Convention against Torture and Other Cruel Inhuman or Degrading Treatment or Punishment",
+        "abbreviation": "CAT",
+        "signature": null,
+        "date": "1990-12-18",
+        "action": "accession",
+        "entry_into_force": "1991-01-17"
+      },
+      {
+        "treaty": "Optional Protocol of the Convention against Torture",
+        "abbreviation": "CAT-OP",
+        "signature": "2003-09-24",
+        "date": "2009-07-02",
+        "action": "ratification",
+        "entry_into_force": "2009-08-01"
+      },
+      {
+        "treaty": "International Covenant on Civil and Political Rights",
+        "abbreviation": "CCPR",
+        "signature": "1968-06-27",
+        "date": "1974-12-09",
+        "action": "ratification",
+        "entry_into_force": "1976-03-23"
+      },
+      {
+        "treaty": "Second Optional Protocol to the International Covenant on Civil and Political Rights aiming to the abolition of the death penalty",
+        "abbreviation": "CCPR-OP2-DP",
+        "signature": "1990-03-15",
+        "date": "1991-02-27",
+        "action": "ratification",
+        "entry_into_force": "1991-07-11"
+      },
+      {
+        "treaty": "Convention on the Elimination of All Forms of Discrimination against Women",
+        "abbreviation": "CEDAW",
+        "signature": "1980-09-04",
+        "date": "1982-01-07",
+        "action": "ratification",
+        "entry_into_force": "1982-02-06"
+      },
+      {
+        "treaty": "International Convention on the Elimination of All Forms of Racial Discrimination",
+        "abbreviation": "CERD",
+        "signature": null,
+        "date": "1970-09-15",
+        "action": "accession",
+        "entry_into_force": "1970-10-15"
+      },
+      {
+        "treaty": "International Covenant on Economic, Social and Cultural Rights",
+        "abbreviation": "CESCR",
+        "signature": "1968-06-27",
+        "date": "1974-12-09",
+        "action": "ratification",
+        "entry_into_force": "1976-01-03"
+      },
+      {
+        "treaty": "Convention on the Rights of the Child",
+        "abbreviation": "CRC",
+        "signature": "1990-01-26",
+        "date": "1990-09-28",
+        "action": "ratification",
+        "entry_into_force": "1990-10-28"
+      },
+      {
+        "treaty": "Optional Protocol to the Convention on the Rights of the Child on the involvement of children in armed conflict",
+        "abbreviation": "CRC-OP-AC",
+        "signature": "2000-09-06",
+        "date": "2001-11-10",
+        "action": "ratification",
+        "entry_into_force": "2002-02-12"
+      },
+      {
+        "treaty": "Optional Protocol to the Convention on the Rights of the Child on the sale of children child prostitution and child pornography",
+        "abbreviation": "CRC-OP-SC",
+        "signature": "2000-09-06",
+        "date": "2001-10-18",
+        "action": "ratification",
+        "entry_into_force": "2002-01-18"
+      },
+      {
+        "treaty": "Convention on the Rights of Persons with Disabilities",
+        "abbreviation": "CRPD",
+        "signature": "2007-09-26",
+        "date": "2011-01-31",
+        "action": "ratification",
+        "entry_into_force": "2011-03-02"
+      }
+    ]
+  }
+}
